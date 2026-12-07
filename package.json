@@ -25,7 +25,7 @@
   "license": "ISC",
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@mdn/browser-compat-data": "8.1.11",
+    "@mdn/browser-compat-data": "8.1.12",
     "astro": "7.4.13",
     "postcss": "8.5.34",
     "postcss-html": "^2.0.1",
